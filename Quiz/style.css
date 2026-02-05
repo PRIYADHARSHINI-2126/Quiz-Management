@@ -1,0 +1,142 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(270deg, #74ebd5, #acb6e5, #74ebd5);
+    background-size: 600% 600%;
+    animation: bgMove 12s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@keyframes bgMove {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.container {
+    width: 430px;
+    padding: 28px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+    animation: floatCard 3s ease-in-out infinite;
+}
+
+@keyframes floatCard {
+    0% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-6px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+h2 {
+    text-align: center;
+    color: #5a3fc0;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 6px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #5a3fc0;
+    box-shadow: 0 0 6px rgba(90, 63, 192, 0.4);
+}
+
+button {
+    width: 100%;
+    padding: 11px;
+    margin-top: 12px;
+    border-radius: 10px;
+    border: none;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px) scale(1.01);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+}
+
+.option {
+    width: 100%;
+    background-color: #ffffff;
+    color: #11070d;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 11px;
+    margin: 8px 0;
+    cursor: pointer;
+    font-size: 15px;
+    transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.option:hover {
+    transform: translateX(4px);
+    box-shadow: 0 4px 10px rgba(217, 171, 171, 0.12);
+}
+
+.option:disabled {
+    cursor: not-allowed;
+}
+
+#time {
+    color: #ff4757;
+    font-weight: bold;
+}
+
+#navButtons button {
+    width: 45%;
+}
+
+#backToRole button,
+#backFromStartBtn {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background: linear-gradient(135deg, #ff7e5f, #feb47b);
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+#backToRole button:hover,
+#backFromStartBtn:hover {
+    transform: translateY(-2px) scale(1.01);
+    box-shadow: 0 6px 12px rgba(15, 129, 81, 0.2);
+}
+.option.correct {
+    background-color: #2ed573;
+    color: #ffffff;
+    border-color: #2ed573;
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz Organizer System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="roleSelect" class="container">
+    <h2>Select Your Role</h2>
+    <button onclick="selectRole('organizer')">Quiz Organizer</button>
+    <button onclick="selectRole('attender')">Quiz Attender</button>
+</div>
+<div id="mainApp" class="container" style="display:none;">
+    <div id="organizer">
+        <h2>Organizer Panel</h2>
+        <input type="text" id="question" placeholder="Enter question">
+        <input type="text" id="opt1" placeholder="Option 1">
+        <input type="text" id="opt2" placeholder="Option 2">
+        <input type="text" id="opt3" placeholder="Option 3">
+        <input type="text" id="opt4" placeholder="Option 4">
+        <input type="number" id="answer" placeholder="Correct option (0-3)">
+        <button onclick="addQuestion()">Add Question</button>
+        <button onclick="submitQuestions()">Submit All Questions</button>
+        <p id="msg"></p>
+    </div>
+    <div id="quiz" style="display:none;">
+        <h2 id="qText"></h2>
+        <div id="options"></div>
+        <p>Time: <span id="time">10</span>s</p>
+        <div id="navButtons" style="display:flex; justify-content:space-between; margin-top:10px;">
+            <button id="backBtn" onclick="prevQuestion()">Back</button>
+            <button id="nextBtn" onclick="nextQuestion()">Next</button>
+        </div>
+        <div id="backToRole" style="margin-top:15px; text-align:center;">
+            <button onclick="backToRole()">Back to Role Selection</button>
+        </div>
+    </div>
+    <div id="result" style="display:none;"></div>
+    <div id="startQuizDiv" style="text-align:center;">
+        <button id="startBtn" onclick="startQuiz()" style="display:none;">Start Quiz</button>
+        <button id="backFromStartBtn" onclick="backToRole()" style="display:none; margin-top:10px;">Back</button>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
